@@ -1,3 +1,6 @@
+<p align="center">
+  <img height="128" width="128" src="https://github.com/nathan21hz/Mimosa/raw/master/img/logo.png" />
+</p>
 <h1 align="center">Mimosa</h1>
 <p align="center">一体化 <i>爬虫/数据监控/推送</i> 工具</p>
 
